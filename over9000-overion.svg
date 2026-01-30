@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+
+  <!-- Background -->
+  <rect width="512" height="512" rx="90" fill="#000000"/>
+
+  <!-- Aura -->
+  <circle cx="256" cy="256" r="200" fill="#ffb700" opacity="0.25"/>
+  <circle cx="256" cy="256" r="165" fill="#ffb700" opacity="0.35"/>
+
+  <!-- Overion Head (High Contrast) -->
+  <path d="
+    M256 110
+    C190 120 160 200 165 260
+    C170 340 215 385 256 385
+    C297 385 342 340 347 260
+    C352 200 322 120 256 110 Z"
+    fill="#ffffff"
+    stroke="#ffb700"
+    stroke-width="12"/>
+
+  <!-- Eyes -->
+  <rect x="210" y="240" width="36" height="14" rx="7" fill="#000000"/>
+  <rect x="266" y="240" width="36" height="14" rx="7" fill="#000000"/>
+
+  <!-- Energy Mark -->
+  <polygon points="256,280 244,320 268,320" fill="#ffb700"/>
+
+</svg>
